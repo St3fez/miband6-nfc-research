@@ -1,0 +1,24 @@
+# Never commit firmware binaries or device data (copyrighted / not ours)
+*.fw
+*.res
+*.ft
+*.bin
+
+# Ghidra project database (contains disassembled firmware = derivative work)
+*.gpr
+*.rep/
+ghidra-project/
+
+# Keys and secrets
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+band-key*
+*token*
+.env
+
+# Python
+__pycache__/
+*.pyc
